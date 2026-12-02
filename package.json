@@ -5,9 +5,11 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "test:openrouter": "node scripts/test-openrouter.mjs"
   },
   "dependencies": {
+    "@openrouter/sdk": "^1.5.162",
     "@supabase/supabase-js": "^2.120.0",
     "jszip": "^3.10.2",
     "lucide-react": "^0.454.0",

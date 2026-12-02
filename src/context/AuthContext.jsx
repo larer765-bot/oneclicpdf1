@@ -68,7 +68,8 @@ export function AuthProvider({ children }) {
       email: cleanEmail,
       password,
       options: {
-        data: { full_name: cleanName }
+        data: { full_name: cleanName },
+        emailRedirectTo: new URL("/connexion", window.location.origin).toString()
       }
     });
 

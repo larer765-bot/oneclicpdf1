@@ -5,6 +5,7 @@ import { AuthProvider } from "@/context/AuthContext";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import CookieConsent from "@/components/CookieConsent";
+import InstallPrompt from "@/components/InstallPrompt";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://oneclicpdf.com";
 
@@ -73,6 +74,7 @@ export default function RootLayout({ children }) {
             <SiteHeader />
             <div className="flex-1">{children}</div>
             <SiteFooter />
+            <InstallPrompt />
             <CookieConsent />
           </PdfTransferProvider>
         </AuthProvider>
